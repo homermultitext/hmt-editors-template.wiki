@@ -11,3 +11,5 @@ We can organize the list here by repo where the issue should be filed.
 
 ## `hmt-lexicon`
 
+-  request for new lexical entity.  What do we need in template?
+-  bug report on failed parse.   What do we need in template?
