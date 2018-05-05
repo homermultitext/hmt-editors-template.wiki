@@ -1,0 +1,1 @@
+We are documenting here in the `hmt-editors-template` wiki all the HMT-specific issue templates we need, but note that these templates will actually need to be created in *other* repositories (e.g., `hmt-authlists`), since HMT editors do not normally file issues on the template workspace.
