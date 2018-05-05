@@ -13,3 +13,8 @@ We can organize the list here by repo where the issue should be filed.
 
 -  request for new lexical entity.  What do we need in template?
 -  bug report on failed parse.   What do we need in template?
+
+
+## `hmt-archive`
+
+-  request to submit verified page to the archive.   What do we need in template?
